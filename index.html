@@ -3,100 +3,65 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-  <title>PicoSpark 宣传文案｜公众号版</title>
+  <title>我用 PicoSpark 跑了一次商品图任务｜优化版</title>
   <style>
     :root {
-      --bg: #f5f7fa;
+      --bg: #f3f6f9;
       --paper: #ffffff;
-      --text: #1f2a37;
-      --muted: #5f6b7a;
-      --line: #e4e8ef;
-      --brand: #0f6b6f;
-      --brand-soft: #e7f5f4;
-      --title: #0c3f52;
+      --text: #1f2937;
+      --muted: #667085;
+      --line: #e6eaf0;
+      --brand: #0f766e;
+      --brand-soft: #eaf7f5;
+      --title: #12344a;
     }
-
     * { box-sizing: border-box; }
-
     body {
       margin: 0;
       background: var(--bg);
       color: var(--text);
       font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
-      line-height: 1.8;
+      line-height: 1.85;
       -webkit-font-smoothing: antialiased;
     }
-
-    .page {
-      width: 100%;
-      max-width: 760px;
-      margin: 0 auto;
-      padding: 18px 14px 40px;
-    }
-
+    .page { max-width: 760px; margin: 0 auto; padding: 18px 14px 44px; }
     .article {
       background: var(--paper);
       border: 1px solid var(--line);
       border-radius: 14px;
       overflow: hidden;
-      box-shadow: 0 6px 26px rgba(16, 24, 40, 0.06);
+      box-shadow: 0 8px 28px rgba(16, 24, 40, 0.06);
     }
-
-    .content {
-      padding: 18px 16px 28px;
-    }
-
+    .content { padding: 18px 16px 30px; }
     h1 {
       margin: 0 0 14px;
-      font-size: 27px;
-      line-height: 1.35;
       color: var(--title);
-      letter-spacing: 0.2px;
+      font-size: 28px;
+      line-height: 1.35;
+      letter-spacing: .2px;
     }
-
-    .lead {
-      margin: 0 0 18px;
-      color: var(--muted);
-      font-size: 15px;
-    }
-
     h2 {
       margin: 28px 0 10px;
       font-size: 22px;
       line-height: 1.45;
-      color: #123f52;
+      color: #17455a;
       border-left: 4px solid var(--brand);
       padding-left: 10px;
     }
-
-    h3 {
-      margin: 20px 0 8px;
-      font-size: 18px;
-      line-height: 1.5;
-      color: #1a4a5a;
-    }
-
-    p {
-      margin: 10px 0;
-      font-size: 16px;
-    }
-
-    ul, ol {
-      margin: 10px 0;
-      padding-left: 22px;
-      font-size: 16px;
-    }
-
+    p { margin: 10px 0; font-size: 16px; }
+    ul, ol { margin: 10px 0; padding-left: 22px; font-size: 16px; }
     li { margin: 6px 0; }
-
-    .highlight {
-      background: var(--brand-soft);
-      border: 1px solid #c8e6e4;
-      border-radius: 10px;
-      padding: 10px 12px;
-      margin: 12px 0;
+    .lead { color: var(--muted); margin-bottom: 18px; }
+    .tag {
+      display: inline-block;
+      margin-bottom: 12px;
+      font-size: 12px;
+      color: #0b5f67;
+      background: #e8f5f3;
+      border: 1px solid #b8e3de;
+      border-radius: 999px;
+      padding: 4px 10px;
     }
-
     .image-wrap {
       margin: 14px 0 18px;
       border: 1px solid var(--line);
@@ -104,51 +69,48 @@
       overflow: hidden;
       background: #fff;
     }
-
     .image-wrap img {
-      display: block;
       width: 100%;
       height: auto;
-      aspect-ratio: 16 / 9;
+      display: block;
+      aspect-ratio: 16/9;
       object-fit: cover;
     }
-
     .caption {
       margin: 0;
       padding: 8px 10px 10px;
-      font-size: 13px;
-      color: #6a7484;
       border-top: 1px solid var(--line);
+      font-size: 13px;
+      color: var(--muted);
       background: #fafbfd;
       line-height: 1.6;
     }
-
+    .quote {
+      margin: 14px 0;
+      background: var(--brand-soft);
+      border: 1px solid #cdece8;
+      border-radius: 10px;
+      padding: 11px 12px;
+    }
     .summary {
       margin-top: 20px;
-      padding: 14px;
-      background: #f8fbff;
-      border: 1px solid #d9e7f8;
+      border: 1px solid #dce6f4;
       border-radius: 10px;
+      background: #f8fbff;
+      padding: 14px;
     }
-
     .cta {
       margin-top: 16px;
-      padding: 14px;
       border-radius: 12px;
-      background: linear-gradient(135deg, #0f5560, #0f7f77);
+      padding: 14px;
       color: #fff;
+      background: linear-gradient(135deg, #0f5d63, #0f7d72);
     }
-
-    .cta strong {
-      display: block;
-      margin-bottom: 4px;
-      font-size: 17px;
-    }
-
+    .cta strong { display:block; margin-bottom: 4px; font-size: 17px; }
     @media (min-width: 768px) {
-      .page { padding: 28px 20px 60px; }
-      .content { padding: 26px 30px 34px; }
-      h1 { font-size: 32px; }
+      .page { padding: 28px 20px 56px; }
+      .content { padding: 26px 30px 36px; }
+      h1 { font-size: 34px; }
       h2 { font-size: 24px; }
       p, ul, ol { font-size: 17px; }
     }
@@ -158,110 +120,89 @@
   <main class="page">
     <article class="article">
       <section class="content">
-        <h1>PicoSpark 来了：免折腾、少配置，把商品图生产这件事一次跑通</h1>
-        <p class="lead">配图优化版（含 6 张核心插图）</p>
+        <span class="tag">实测口吻优化版</span>
+        <h1>我用 PicoSpark 跑了一次商品图任务，结果比我预期更“省心”</h1>
+        <p class="lead">这是一版偏真实复盘风格的软文版本：减少“产品腔”，增加体验判断和边界说明。</p>
 
         <div class="image-wrap">
           <img src="./picospark_images/01.png" alt="封面图-商品视觉生产工作台" />
-          <p class="caption">图注：PicoSpark 将素材、任务、生成结果放在同一工作台中，减少跨工具切换。</p>
+          <p class="caption">图注：我这次主要看的是“能不能稳定交付”，不是单次出图好不好看。</p>
         </div>
 
         <p>你好，我是 Rain。</p>
-        <p>做商品内容这件事，很多团队都有同一个体感：不是不会做图，而是<strong>做图太慢、太碎、太依赖人盯流程</strong>。</p>
-        <p>你可能也遇到过这些情况：</p>
+        <p>这段时间我一直在做一件很具体的事：把商品图生产流程跑顺。不是“出一张好看图”，而是“这周上新的图能不能稳定交付”。</p>
+        <p>说实话，我之前对这类工具有点审美疲劳：功能看起来都很强，但一到实操就会遇到老问题——参数反复填、流程断点多、结果难管理。</p>
+        <p>所以这次我没有看宣传页，直接拿 PicoSpark 跑了一轮真实任务。先说结论：<strong>它不属于那种“看一眼就惊艳”的产品，但是那种“你真干活时会觉得顺手”的产品。</strong></p>
+
+        <h2>先说我为什么会试它</h2>
+        <p>我们平时做图最烦的，不是模型能力，而是协同成本：</p>
         <ul>
-          <li>一个产品要铺多个渠道，尺寸和风格反复改；</li>
-          <li>需求在群里来回传，参数经常缺，返工很高；</li>
-          <li>任务发出去后，没人知道当前跑到哪一步；</li>
-          <li>紧急活动当天，图还在“处理中”。</li>
+          <li>同一商品要出多个版本，改来改去；</li>
+          <li>群里不停问“还差几张”“跑到哪一步了”；</li>
+          <li>图出来后散在各处，后面复用很痛苦。</li>
         </ul>
+        <p>这几个点堆在一起，才是效率黑洞。</p>
 
-        <div class="highlight">
-          先说结论：它不是“再一个 AI 出图工具”，而是把商品出图做成了一个可以稳定复用的工作流。
-        </div>
-
-        <h2>1）痛点先说清：不是不会做图，而是流程成本太高</h2>
         <div class="image-wrap">
           <img src="./picospark_images/02.png" alt="痛点对比图" />
-          <p class="caption">图注：左侧是反复改图和沟通损耗，右侧是流程化后的稳定交付。</p>
-        </div>
-        <p>很多团队已经在用 AI 了，但还是“忙而乱”。原因通常不是模型不够强，而是流程没有打通。</p>
-
-        <h2>2）PicoSpark 到底是什么：把“单次出图”升级为“商品视觉生产流”</h2>
-        <p>很多工具能生成图片，但业务真正需要的是<strong>稳定交付</strong>。</p>
-        <p>PicoSpark 的价值在于，它把几个关键环节连起来了：</p>
-        <ul>
-          <li>输入层：只要提供核心信息（如 <code>X-API-Key</code> 与 <code>productId</code>）；</li>
-          <li>处理层：自动解析用户上下文、自动获取 draft、自动补默认参数；</li>
-          <li>执行层：自动判断缺口并继续生成；</li>
-          <li>结果层：自动查询任务并回写到本地目录 <code>imagesSpace/&lt;productId&gt;/</code>。</li>
-        </ul>
-
-        <div class="image-wrap">
-          <img src="./picospark_images/03.png" alt="工作流图" />
-          <p class="caption">图注：从输入到归档的完整闭环，核心是“少手工、可追踪、可沉淀”。</p>
+          <p class="caption">图注：左边是我以前常见的“人盯流程”状态，右边是流程打通后的协作状态。</p>
         </div>
 
-        <h2>3）实测流程：从输入到落地，完整跑一遍</h2>
-        <h3>第一步：给最小必要输入</h3>
+        <h2>我是怎么测的</h2>
+        <p>我刻意按“最普通运营同学会用的方式”来跑，不走复杂玩法。前面只给了两个输入：</p>
         <ul>
           <li><code>X-API-Key</code></li>
           <li><code>productId</code></li>
         </ul>
-        <p>不用先手工拼接大量上下文，前置准备更轻。</p>
-
-        <h3>第二步：自动补齐上下文</h3>
-        <ul>
-          <li>解析 <code>X-External-User-Id</code></li>
-          <li>自动获取 <code>draftId</code></li>
-          <li>自动填充默认参数</li>
-        </ul>
-        <p>这一步减少了最常见的人肉配置错误。</p>
-
-        <h3>第三步：按缺口继续生成</h3>
-        <p>系统会判断“还缺几张图”，补充后可继续推进，无需整轮重开。</p>
-
-        <h3>第四步：状态追踪 + 结果落盘</h3>
-        <p>可持续查询任务状态；完成后自动写入：<code>imagesSpace/&lt;productId&gt;/</code>。</p>
+        <p>然后看它能不能自己把后面流程接住。结果是：它会自动补齐一部分上下文（比如用户信息、draft相关参数），不用我每一步都手动拼配置。这个细节看起来不“炫”，但真的省事。</p>
 
         <div class="image-wrap">
-          <img src="./picospark_images/04.png" alt="实测图-任务进度看板" />
-          <p class="caption">图注：任务进度、成功率、结果缩略图在同一界面可见，减少反复确认成本。</p>
+          <img src="./picospark_images/03.png" alt="工作流图" />
+          <p class="caption">图注：输入少、自动补全多，这一步直接减少了返工和错配。</p>
         </div>
 
-        <h2>4）效果展示：同一商品，多风格批量产出</h2>
-        <p>同一商品可快速生成多套主图，覆盖不同渠道和投放场景。</p>
+        <h2>我最在意的一点：中途断了能不能接着跑</h2>
+        <p>真实业务里，素材一次给齐是理想状态，现实经常是“先来一部分，后面再补”。PicoSpark 这一点做得还不错：会判断还缺几张，补完后可以继续，不用整轮重开。</p>
+        <p>这件事对一线同学很重要。因为真正拖慢节奏的，往往不是第一次提交，而是“重来”这两个字。</p>
+
+        <div class="image-wrap">
+          <img src="./picospark_images/04.png" alt="任务进度看板" />
+          <p class="caption">图注：我更看重“任务是否可持续推进”，而不是一次性跑得多漂亮。</p>
+        </div>
+
+        <h2>跑完后的管理体验，也挺加分</h2>
+        <p>我之前经常遇到：图是出了，但链接散在聊天记录里，后面复盘找不到。这次结果会按商品写到目录里（<code>imagesSpace/&lt;productId&gt;/</code>），后续复用明显轻松很多。</p>
+        <p>简单说，它不是只负责“生成”，而是把“生成后的交付动作”也照顾到了。</p>
 
         <div class="image-wrap">
           <img src="./picospark_images/05.png" alt="同商品多风格主图墙" />
-          <p class="caption">图注：同一商品输出清爽风、质感风、促销风等多版本，便于快速测试与分发。</p>
+          <p class="caption">图注：同商品多版本输出后，后面的分发和测试会更有余地。</p>
         </div>
 
-        <h2>5）它真正解决的，不是“出一张图”，而是协同效率</h2>
-        <p>PicoSpark 的核心收益可以归纳为三点：</p>
+        <h2>也说两句实话（不是彩虹屁）</h2>
         <ol>
-          <li><strong>速度</strong>：缩短从需求到上线的出图周期；</li>
-          <li><strong>稳定性</strong>：减少流程断点和人为配置错误；</li>
-          <li><strong>可沉淀</strong>：按商品归档，结果可复用、可复盘。</li>
+          <li><strong>它不会替你做审美判断</strong>：素材质量和风格方向，还是要人来把关。</li>
+          <li><strong>它更偏流程效率，不是创意灵感工具</strong>：如果你要“天马行空创意”，它未必是第一优先；但如果你要“今天这批图必须稳定交付”，它很合适。</li>
         </ol>
 
         <div class="image-wrap">
           <img src="./picospark_images/06.png" alt="价值总结图" />
-          <p class="caption">图注：速度、稳定性、可沉淀，决定了团队是否能长期规模化生产内容。</p>
+          <p class="caption">图注：它的价值更像“效率底盘”，不是“审美外挂”。</p>
         </div>
 
         <div class="summary">
-          <h3>最后总结</h3>
-          <p>这次实测下来，我对 PicoSpark 的判断很明确：它的核心不是“让 AI 再快一点”，而是<strong>让商品视觉生产变得可持续、可规模化</strong>。</p>
-          <p><strong>PicoSpark = 用最小输入，跑通商品图从生成到落地的整条链路。</strong></p>
+          <h2 style="margin-top:0">最后一句总结</h2>
+          <p>如果你现在正被“出图慢、返工多、流程乱”卡住，我建议你别先看参数表，直接拿一个真实 <code>productId</code> 跑一遍。你会很快判断出它值不值得用。</p>
+          <p><strong>我的判断是：值得，尤其适合已经进入规模化内容生产阶段的团队。</strong></p>
         </div>
 
         <div class="cta">
-          <strong>建议直接跑一次真实商品流程</strong>
-          被“出图慢、返工多、流程乱”卡住时，最有效的验证方式是：挑一个 productId，从输入到归档完整走一遍。
+          <strong>建议你直接做一次小样测试</strong>
+          别先纠结完美方案，先拿一个真实商品走完“输入→生成→归档”闭环，再决定是否全面接入。
         </div>
       </section>
     </article>
   </main>
 </body>
 </html>
+
